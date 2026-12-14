@@ -15,7 +15,22 @@ struct ScoreboardView: View {
         VStack {
 
             // Build the screen here.
-            Text("Challenge 4")
+            HStack(spacing: 60){
+                
+            //The score: a word above a number
+                VStack{
+                    Text("Score")
+                    Text("0")
+                        .font(.largeTitle)
+                }
+                
+                // The card left: a word above a number
+                VStack{
+                    Text("Cardleft")
+                    Text("9")
+                        .font(.largeTitle)
+                }
+            }
 
         }
         .frame(width: 400, height: 300)
